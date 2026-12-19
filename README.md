@@ -5,9 +5,9 @@ FitTrack is an Android application developed using Java and Android Studio. It h
 ## 👩‍💻 Student Information
 
 - **Name:** Nimra Kanwal
-- **Roll Number:** [Enter Your Roll Number]
-- **Section:** [Enter Your Section]
-- **Project Code:** [P1–P5]
+- **Roll Number:** 113-BSCS/24-360
+- **Section:** BSCS 5th Semester
+- **Project Code:** P4
 
 ## ✨ Features
 
@@ -60,7 +60,7 @@ FitTrack is an Android application developed using Java and Android Studio. It h
 - **Platform:** Android
 - **Programming Language:** Java
 - **Layout Design:** XML
-- **Minimum SDK:** [Enter your minSdkVersion]
+- **Minimum SDK:** 23
 - **IDE:** Android Studio
 
 ## ⚠️ Disclaimer
